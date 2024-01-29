@@ -11,5 +11,5 @@ Welcome to the trustification wiki!
 
 |          | Staging                            | Production                 |
 |---------:|------------------------------------|----------------------------|
-| Upstream | `main`        | `staging` |
-| Product  | `stable` | ?? |
+| Upstream | [main](https://github.com/trustification/trustification/commits/main/) | [staging](https://github.com/trustification/trustification/commits/staging) |
+| Product  | [stable](https://github.com/trustification/trustification/commits/stable) | AppSRE takes images create on `stable` branch |
